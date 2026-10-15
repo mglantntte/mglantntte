@@ -8,7 +8,7 @@
   <img src="./assets/stack.svg" width="80%" />
 </p>
 
-<h2 align="center">🔗 Badges</h2>
+<h2 align="center">Badges</h2>
 
 <p align="center">
   <a href="https://github.com/mglantntte">
@@ -20,7 +20,7 @@
   <a href="https://yourportfolio.com">
     <img src="./assets/badge3.svg" />
   </a>
-  <a href="mailto:miguelabaluca2004@gmail.com">
+  <a href="https://miguelabaluca2004@gmail.com">
     <img src="./assets/badge4.svg" />
   </a>
 </p>
