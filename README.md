@@ -1,9 +1,5 @@
 <img src="assets/top.gif" width="100%" />
 
-<h2 align="center">
-  <code>&gt; tech_stack</code>
-</h2>
-
 <p align="center">
   <img src="./assets/stack.svg" width="80%" />
 </p>
