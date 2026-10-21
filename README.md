@@ -1,9 +1,5 @@
 <img src="assets/top.gif" width="100%" />
 
-<p align="center">
-  <img src="./assets/stack.svg" width="80%" />
-</p>
-
 <h2 align="center">Badges</h2>
 
 <p align="center">
