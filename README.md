@@ -6,10 +6,10 @@
   <a href="https://github.com/mglantntte">
     <img src="./assets/badge1.svg" />
   </a>
-  <a href="https://linkedin.com/in/YOUR-USERNAME">
+  <a href="https://linkedin.com/in/miguelabaluca">
     <img src="./assets/badge2.svg" />
   </a>
-  <a href="https://yourportfolio.com">
+  <a href="https://miguela-baluca.vercel.app"> 
     <img src="./assets/badge3.svg" />
   </a>
   <a href="https://miguelabaluca2004@gmail.com">
